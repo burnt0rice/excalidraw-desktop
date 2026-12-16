@@ -36,3 +36,7 @@ html, body {
   0% { transform: rotate(0deg); }
   100% { transform: rotate(360deg); }
 }
+
+/*canvas.excalidraw__canvas.interactive {*/
+/*  cursor: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAABKklEQVR4AeyQMWuDUBSFpUMpgpCp/Q0OWXV3fhmL4NClf0LbudU/0aWDIB3zZnddM/gb2ikgSOnUc4oU4rvPJJAhQ+ReOO/ccz/kXjkn/i5A8aAruE9jU0Paa+6GyvO8zyAI3tM0fWFT0wNOocWyAZXruh9lWd42TbPI89xhU9PjDDQRKgLxF29VVd0oZe7Q44wZQI2SgCvf96+5aKRHgzNm8DRuKgGXURQtEJ6tMbOchiTgNHPUWwJu6rre7qOMmc00JwHXXdf9aK2n2f83Z8zAWKN3SgI6fd8/xnH8zcWdNB70OGMGT6NEIFJ6GIb7JEm+wjDcZlnmsKnpccYM2igbkEGNv7hr2/ahKIpnNjU9DK33mANi7694p1coNjWkvQ4B2reFyfkDfwEAAP//jphy5gAAAAZJREFUAwAIim4pJrgDkgAAAABJRU5ErkJggg==") 10 10, auto !important;*/
+/*}*/
